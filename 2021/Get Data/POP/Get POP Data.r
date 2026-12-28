@@ -26,10 +26,10 @@
 #	            copy the new length bin labels into 'len_bin_labels.csv'.
 #	Step 4: Define your oracle username and password here (for both AFSC and AKFIN):
 
-		username_afsc="hulsonp"
-		password_afsc="Liam1Fin2Bri3!"
-		username_akfin="phulson"
-		password_akfin="$blwins1"
+		username_afsc=""
+		password_afsc=""
+		username_akfin=""
+		password_akfin=""
 
 #	Step 5: Run this code and enjoy your new data file! Code to automatically
 #	   compare the new data to the old data to find differences has not
